@@ -323,7 +323,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     AVCSecureVdecCA \
     VP9SecureVdecCA \
-    android.hardware.graphics.composer@2.1-resources \
     arm.graphics-V1-ndk_platform \
     gc02m1_mipi_raw_IdxMgr \
     gc02m1_mipi_raw_tuning \
@@ -346,7 +345,6 @@ PRODUCT_PACKAGES += \
     libHEVCdec_sa.ca7.android \
     libJpgEncPipe \
     libMtkSpeechEnh \
-    libOpenCL \
     libSQLiteModule_VER_ALL \
     libSonyIMX230PdafLibrary \
     libSonyIMX230PdafLibraryWrapper \
@@ -363,7 +361,6 @@ PRODUCT_PACKAGES += \
     libabfadp \
     libadpcmdec_mtk \
     libaedv \
-    libalsautils \
     libapmonitor_vendor \
     libapu_mdw \
     libaudio_param_parser-vnd \
@@ -380,7 +377,6 @@ PRODUCT_PACKAGES += \
     libaurisysdemo \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
-    libbluetooth_audio_session \
     libbluetooth_audio_session_mediatek \
     libbluetooth_hw_test \
     libbluetooth_mtk \
@@ -433,21 +429,15 @@ PRODUCT_PACKAGES += \
     libcarrierconfig \
     libccci_util \
     libcharon-ss \
-    libcodec2_hidl@1.0 \
-    libcodec2_hidl@1.1 \
-    libcodec2_hidl@1.2 \
-    libcodec2_hidl_plugin \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_soft_common \
     libcodec2_soft_mtk_alacdec \
     libcodec2_soft_mtk_apedec \
     libcodec2_soft_mtk_imaadpcmdec \
     libcodec2_soft_mtk_mp3dec \
     libcodec2_soft_mtk_msadpcmdec \
     libcodec2_store_dolby \
-    libcodec2_vndk \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
@@ -616,8 +606,6 @@ PRODUCT_PACKAGES += \
     librilfusion \
     librt_extamp_intf \
     libsensor_custom \
-    libsensorndkbridge \
-    libsfplugin_ccodec_utils \
     libsimaka \
     libsimlock \
     libsimmelock \
@@ -653,10 +641,8 @@ PRODUCT_PACKAGES += \
     libvpud_vcodec \
     libvt_custom \
     libwapi \
-    libwifi-hal \
     libwifitest \
     libwo \
-    libwpa_client \
     libwpfa \
     libwvhidl \
     s5k4h7yx_mipi_raw_IdxMgr \
@@ -725,7 +711,6 @@ PRODUCT_PACKAGES += \
     libMEOW_data \
     libMEOW_qt \
     libMEOW_trace \
-    android.hardware.bluetooth.audio@2.0-impl \
     android.hardware.bluetooth@1.1-impl-mediatek \
     android.hardware.boot@1.0-impl-1.2-mtkimpl \
     android.hardware.camera.provider@2.6-impl-mediatek \
@@ -733,8 +718,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl-mediatek \
     android.hardware.graphics.allocator@4.0-impl-mediatek \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
-    android.hardware.memtrack@1.0-impl \
-    android.hardware.thermal@1.0-impl \
     android.hardware.thermal@2.0-impl \
     audio.bluetooth.default \
     audio.primary.mt6768 \
