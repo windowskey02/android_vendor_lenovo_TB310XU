@@ -458,7 +458,6 @@ PRODUCT_PACKAGES += \
     libcustom_nvram \
     libcvsd_mtk \
     libdecrypt \
-    libdrm \
     libeffecthal.base \
     libfeature.face \
     libfeature.stereo.provider \
