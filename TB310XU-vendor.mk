@@ -642,6 +642,7 @@ PRODUCT_PACKAGES += \
     libvpud_vcodec \
     libvt_custom \
     libwapi \
+    libarcsoft_faceid \
     libwifi-hal-mtk \
     libwifitest \
     libwo \
