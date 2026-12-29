@@ -7629,3 +7629,27 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+android_app_import {
+    name: "ImsService",
+    owner: "lenovo",
+    apk: "proprietary/system_ext/priv-app/ImsService/ImsService.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "mediatek-common",
+    owner: "lenovo",
+    jars: ["proprietary/system/framework/mediatek-common.jar"],
+}
+
+dex_import {
+    name: "mediatek-ims-base",
+    owner: "lenovo",
+    jars: ["proprietary/system/framework/mediatek-ims-base.jar"],
+}
