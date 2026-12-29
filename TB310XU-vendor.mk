@@ -740,4 +740,8 @@ PRODUCT_PACKAGES += \
     libdpframework \
     libmtk_drvb_mt6768 \
     libpq_prot_mt6768 \
-    libmtkcam_streaminfo_plugin-p1stt
+    libmtkcam_streaminfo_plugin-p1stt \
+    libladder \
+    libdapparamstorage \
+    libdlbdsservice \
+    vendor.mediatek.hardware.camera.isphal@1.1
