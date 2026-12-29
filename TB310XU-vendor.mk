@@ -744,8 +744,4 @@ PRODUCT_PACKAGES += \
     libladder \
     libdapparamstorage \
     libdlbdsservice \
-    vendor.mediatek.hardware.camera.isphal@1.1 \
-    android.hardware.graphics.composer@2.1 \
-    android.hardware.graphics.composer@2.1-resources \
-    libhwc2on1adapter \
-    libhwc2onfbadapter
+    vendor.mediatek.hardware.camera.isphal@1.1
