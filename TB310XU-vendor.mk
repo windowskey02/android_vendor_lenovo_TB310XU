@@ -640,6 +640,7 @@ PRODUCT_PACKAGES += \
     libvpud_vcodec \
     libvt_custom \
     libwapi \
+    libwifi-hal-mtk \
     libwifitest \
     libwo \
     libwpfa \
