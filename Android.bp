@@ -7059,27 +7059,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "audio.bluetooth.default",
-    owner: "lenovo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: ["proprietary/vendor/lib/hw/audio.bluetooth.default.so"],
-        },
-        android_arm64: {
-            srcs: ["proprietary/vendor/lib64/hw/audio.bluetooth.default.so"],
-        },
-    },
-    compile_multilib: "both",
-    relative_install_path: "hw",
-    check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audio.primary.mt6768",
     owner: "lenovo",
     strip: {

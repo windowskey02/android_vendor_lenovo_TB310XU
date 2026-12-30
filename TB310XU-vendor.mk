@@ -721,7 +721,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@4.0-impl-mediatek \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     android.hardware.thermal@2.0-impl \
-    audio.bluetooth.default \
     audio.primary.mt6768 \
     gatekeeper.beanpod \
     gps.default \
